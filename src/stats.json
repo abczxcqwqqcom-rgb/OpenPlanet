@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-25",
+  "data": {
+    "ollama/ollama": {
+      "stars": 191375,
+      "lang": "Go",
+      "color": "#00ADD8",
+      "updated": "2026-12-25"
+    },
+    "microsoft/vscode": {
+      "stars": 194656,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-25"
+    },
+    "localsend/localsend": {
+      "stars": 106255,
+      "lang": "Dart",
+      "color": "#00B4AB",
+      "updated": "2026-12-14"
+    },
+    "obsproject/obs-studio": {
+      "stars": 81680,
+      "lang": "C",
+      "color": "#555555",
+      "updated": "2026-12-24"
+    },
+    "supabase/supabase": {
+      "stars": 116356,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-25"
+    },
+    "AppFlowy-IO/AppFlowy": {
+      "stars": 80900,
+      "lang": "Dart",
+      "color": "#00B4AB",
+      "updated": "2026-12-23"
+    },
+    "microsoft/PowerToys": {
+      "stars": 142969,
+      "lang": "C",
+      "color": "#555555",
+      "updated": "2026-12-25"
+    },
+    "krahets/hello-algo": {
+      "stars": 133599,
+      "lang": "Python",
+      "color": "#3572A5",
+      "updated": "2026-12-25"
+    },
+    "immich-app/immich": {
+      "stars": 124038,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-25"
+    },
+    "Comfy-Org/ComfyUI": {
+      "stars": 153014,
+      "lang": "Python",
+      "color": "#3572A5",
+      "updated": "2026-12-25"
+    },
+    "TeamNewPipe/NewPipe": {
+      "stars": 41620,
+      "lang": "Java",
+      "color": "#b07219",
+      "updated": "2026-12-22"
+    },
+    "withastro/astro": {
+      "stars": 64891,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-24"
+    },
+    "audacity/audacity": {
+      "stars": 19459,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-25"
+    },
+    "Anuken/Mindustry": {
+      "stars": 30235,
+      "lang": "Java",
+      "color": "#b07219",
+      "updated": "2026-12-22"
+    },
+    "ShareX/ShareX": {
+      "stars": 42670,
+      "lang": "C#",
+      "color": "#7355dd",
+      "updated": "2026-12-25"
+    },
+    "freeCodeCamp/freeCodeCamp": {
+      "stars": 460567,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-25"
+    },
+    "jellyfin/jellyfin": {
+      "stars": 60911,
+      "lang": "C#",
+      "color": "#7355dd",
+      "updated": "2026-12-25"
+    },
+    "vitejs/vite": {
+      "stars": 85036,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-25"
+    },
+    "openai/whisper": {
+      "stars": 115565,
+      "lang": "Python",
+      "color": "#3572A5",
+      "updated": "2026-08-31"
+    },
+    "AntennaPod/AntennaPod": {
+      "stars": 8490,
+      "lang": "Java",
+      "color": "#b07219",
+      "updated": "2026-12-23"
+    },
+    "laurent22/joplin": {
+      "stars": 57815,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-25"
+    },
+    "TryGhost/Ghost": {
+      "stars": 56100,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-25"
+    },
+    "keepassxreboot/keepassxc": {
+      "stars": 30856,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-23"
+    },
+    "OpenTTD/OpenTTD": {
+      "stars": 8631,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-25"
+    },
+    "HandBrake/HandBrake": {
+      "stars": 25552,
+      "lang": "C",
+      "color": "#555555",
+      "updated": "2026-12-24"
+    },
+    "nilbuild/developer-roadmap": {
+      "stars": 374570,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-25"
+    },
+    "home-assistant/core": {
+      "stars": 93246,
+      "lang": "Python",
+      "color": "#3572A5",
+      "updated": "2026-12-25"
+    },
+    "usebruno/bruno": {
+      "stars": 49006,
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "updated": "2026-12-24"
+    },
+    "huggingface/transformers": {
+      "stars": 170282,
+      "lang": "Python",
+      "color": "#3572A5",
+      "updated": "2026-12-25"
+    },
+    "AnkiDroid/Anki-Android": {
+      "stars": 12541,
+      "lang": "Kotlin",
+      "color": "#A97BFF",
+      "updated": "2026-12-25"
+    },
+    "zotero/zotero": {
+      "stars": 16300,
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "updated": "2026-12-24"
+    },
+    "gohugoio/hugo": {
+      "stars": 91052,
+      "lang": "Go",
+      "color": "#00ADD8",
+      "updated": "2026-12-24"
+    },
+    "KDE/krita": {
+      "stars": 11054,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-24"
+    },
+    "supertuxkart/stk-code": {
+      "stars": 5550,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-20"
+    },
+    "videolan/vlc": {
+      "stars": 20947,
+      "lang": "C",
+      "color": "#555555",
+      "updated": "2026-12-25"
+    },
+    "EbookFoundation/free-programming-books": {
+      "stars": 404330,
+      "lang": "Python",
+      "color": "#3572A5",
+      "updated": "2026-12-21"
+    },
+    "nextcloud/server": {
+      "stars": 38031,
+      "lang": "PHP",
+      "color": "#4F5D95",
+      "updated": "2026-12-25"
+    },
+    "desktop/desktop": {
+      "stars": 22287,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-23"
+    },
+    "ggml-org/llama.cpp": {
+      "stars": 140681,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-25"
+    },
+    "thunderbird/thunderbird-android": {
+      "stars": 14457,
+      "lang": "Kotlin",
+      "color": "#A97BFF",
+      "updated": "2026-12-23"
+    },
+    "jgraph/drawio": {
+      "stars": 10037,
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "updated": "2026-12-23"
+    },
+    "meta/docusaurus": {
+      "stars": 67001,
+      "lang": "TypeScript",
+      "color": "#3178c6",
+      "updated": "2026-12-24"
+    },
+    "GNOME/gimp": {
+      "stars": 6688,
+      "lang": "C",
+      "color": "#555555",
+      "updated": "2026-12-25"
+    },
+    "luanti-org/luanti": {
+      "stars": 14021,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-22"
+    },
+    "KDE/kdenlive": {
+      "stars": 6397,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-25"
+    },
+    "trekhleb/javascript-algorithms": {
+      "stars": 196796,
+      "lang": "JavaScript",
+      "color": "#f1e05a",
+      "updated": "2026-07-26"
+    },
+    "dani-garcia/vaultwarden": {
+      "stars": 73287,
+      "lang": "Rust",
+      "color": "#dea584",
+      "updated": "2026-12-24"
+    },
+    "organicmaps/organicmaps": {
+      "stars": 16435,
+      "lang": "C++",
+      "color": "#f34b7d",
+      "updated": "2026-12-25"
+    },
+    "jekyll/jekyll": {
+      "stars": 51844,
+      "lang": "Ruby",
+      "color": "#701516",
+      "updated": "2026-10-13"
+    },
+    "yairm210/Unciv": {
+      "stars": 11772,
+      "lang": "Kotlin",
+      "color": "#A97BFF",
+      "updated": "2026-12-24"
+    }
+  }
+}
