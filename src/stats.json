@@ -1,9 +1,9 @@
 {
   "date": "2026-12-26",
-  "collectedAt": "2026-12-26T03:29:24.508Z",
+  "collectedAt": "2026-12-26T03:35:52.220Z",
   "data": {
     "ollama/ollama": {
-      "stars": 191416,
+      "stars": 191417,
       "lang": "Go",
       "color": "#00ADD8",
       "updated": "2026-12-26"
@@ -15,7 +15,7 @@
       "updated": "2026-12-26"
     },
     "localsend/localsend": {
-      "stars": 106319,
+      "stars": 106321,
       "lang": "Dart",
       "color": "#00B4AB",
       "updated": "2026-12-26"
@@ -27,7 +27,7 @@
       "updated": "2026-12-25"
     },
     "supabase/supabase": {
-      "stars": 116370,
+      "stars": 116371,
       "lang": "TypeScript",
       "color": "#3178c6",
       "updated": "2026-12-26"
@@ -99,7 +99,7 @@
       "updated": "2026-12-26"
     },
     "jellyfin/jellyfin": {
-      "stars": 60926,
+      "stars": 60927,
       "lang": "C#",
       "color": "#7355dd",
       "updated": "2026-12-25"
@@ -111,7 +111,7 @@
       "updated": "2026-12-25"
     },
     "openai/whisper": {
-      "stars": 115611,
+      "stars": 115612,
       "lang": "Python",
       "color": "#3572A5",
       "updated": "2026-09-01"
@@ -153,7 +153,7 @@
       "updated": "2026-12-24"
     },
     "nilbuild/developer-roadmap": {
-      "stars": 374585,
+      "stars": 374586,
       "lang": "TypeScript",
       "color": "#3178c6",
       "updated": "2026-12-25"
@@ -171,7 +171,7 @@
       "updated": "2026-12-24"
     },
     "huggingface/transformers": {
-      "stars": 170301,
+      "stars": 170302,
       "lang": "Python",
       "color": "#3572A5",
       "updated": "2026-12-26"
@@ -189,7 +189,7 @@
       "updated": "2026-12-24"
     },
     "gohugoio/hugo": {
-      "stars": 91052,
+      "stars": 91053,
       "lang": "Go",
       "color": "#00ADD8",
       "updated": "2026-12-24"
@@ -231,7 +231,7 @@
       "updated": "2026-12-24"
     },
     "ggml-org/llama.cpp": {
-      "stars": 140716,
+      "stars": 140718,
       "lang": "C++",
       "color": "#f34b7d",
       "updated": "2026-12-26"
@@ -279,7 +279,7 @@
       "updated": "2026-07-26"
     },
     "dani-garcia/vaultwarden": {
-      "stars": 73309,
+      "stars": 73310,
       "lang": "Rust",
       "color": "#dea584",
       "updated": "2026-12-24"
@@ -303,13 +303,13 @@
       "updated": "2026-12-24"
     },
     "pytorch/pytorch": {
-      "stars": 106370,
+      "stars": 106371,
       "lang": "Python",
       "color": "#3572A5",
       "updated": "2026-12-26"
     },
     "blender/blender": {
-      "stars": 24339,
+      "stars": 24340,
       "lang": "C++",
       "color": "#f34b7d",
       "updated": "2026-12-26"
@@ -339,7 +339,7 @@
       "updated": "2026-12-26"
     },
     "public-apis/public-apis": {
-      "stars": 506344,
+      "stars": 506345,
       "lang": "Python",
       "color": "#3572A5",
       "updated": "2026-12-26"
@@ -369,7 +369,7 @@
       "updated": "2026-12-26"
     },
     "FreeCAD/FreeCAD": {
-      "stars": 36969,
+      "stars": 36970,
       "lang": "C++",
       "color": "#f34b7d",
       "updated": "2026-12-26"
@@ -441,7 +441,7 @@
       "updated": "2026-12-25"
     },
     "FFmpeg/FFmpeg": {
-      "stars": 70486,
+      "stars": 70488,
       "lang": "C",
       "color": "#555555",
       "updated": "2026-12-26"
@@ -459,7 +459,7 @@
       "updated": "2026-12-26"
     },
     "jwasham/coding-interview-university": {
-      "stars": 366143,
+      "stars": 366144,
       "lang": "其他",
       "color": "#95999f",
       "updated": "2026-11-08"
@@ -483,7 +483,7 @@
       "updated": "2026-12-26"
     },
     "langchain-ai/langchain": {
-      "stars": 151192,
+      "stars": 151193,
       "lang": "Python",
       "color": "#3572A5",
       "updated": "2026-12-25"
@@ -519,7 +519,7 @@
       "updated": "2026-12-10"
     },
     "donnemartin/system-design-primer": {
-      "stars": 381481,
+      "stars": 381483,
       "lang": "Python",
       "color": "#3572A5",
       "updated": "2026-09-15"
@@ -603,7 +603,7 @@
       "updated": "2026-12-20"
     },
     "ggml-org/whisper.cpp": {
-      "stars": 56460,
+      "stars": 56461,
       "lang": "C++",
       "color": "#f34b7d",
       "updated": "2026-12-11"
@@ -693,7 +693,7 @@
       "updated": "2026-12-05"
     },
     "nodejs/node": {
-      "stars": 122640,
+      "stars": 122641,
       "lang": "JavaScript",
       "color": "#f1e05a",
       "updated": "2026-12-26"
@@ -753,7 +753,7 @@
       "updated": "2026-12-25"
     },
     "oven-sh/bun": {
-      "stars": 97544,
+      "stars": 97545,
       "lang": "Rust",
       "color": "#dea584",
       "updated": "2026-12-26"
@@ -807,7 +807,7 @@
       "updated": "2026-12-21"
     },
     "upscayl/upscayl": {
-      "stars": 54923,
+      "stars": 54924,
       "lang": "TypeScript",
       "color": "#3178c6",
       "updated": "2026-12-25"
@@ -819,7 +819,7 @@
       "updated": "2026-12-26"
     },
     "rust-lang/book": {
-      "stars": 18798,
+      "stars": 18797,
       "lang": "Rust",
       "color": "#dea584",
       "updated": "2026-12-22"
@@ -867,7 +867,7 @@
       "updated": "2026-12-26"
     },
     "excalidraw/excalidraw": {
-      "stars": 138081,
+      "stars": 138082,
       "lang": "TypeScript",
       "color": "#3178c6",
       "updated": "2026-12-25"
@@ -999,7 +999,7 @@
       "updated": "2026-12-26"
     },
     "ossu/computer-science": {
-      "stars": 214012,
+      "stars": 214013,
       "lang": "HTML",
       "color": "#e34c26",
       "updated": "2026-12-09"
@@ -1023,7 +1023,7 @@
       "updated": "2026-12-26"
     },
     "microsoft/markitdown": {
-      "stars": 204447,
+      "stars": 204450,
       "lang": "Python",
       "color": "#3572A5",
       "updated": "2026-12-14"
@@ -1041,7 +1041,7 @@
       "updated": "2026-11-27"
     },
     "ImageMagick/ImageMagick": {
-      "stars": 18155,
+      "stars": 18156,
       "lang": "C",
       "color": "#555555",
       "updated": "2026-12-26"
@@ -1053,7 +1053,7 @@
       "updated": "2026-12-26"
     },
     "docker/compose": {
-      "stars": 39480,
+      "stars": 39481,
       "lang": "Go",
       "color": "#00ADD8",
       "updated": "2026-12-25"
@@ -1173,7 +1173,7 @@
       "updated": "2026-12-26"
     },
     "fastapi/fastapi": {
-      "stars": 105678,
+      "stars": 105680,
       "lang": "Python",
       "color": "#3572A5",
       "updated": "2026-12-25"
