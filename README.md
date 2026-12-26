@@ -1,10 +1,18 @@
 <h1 align="center">开源星球 · OpenPlanet</h1>
 
-<p align="center">用中文发现好用的 GitHub 项目，找到下载、试用和学习入口。</p>
+<p align="center">10 个分类，50 个精选 GitHub 项目。按用途搜索，查看中文介绍和上手建议。</p>
 
-![开源星球桌面首页](docs/desktop.webp)
+<p align="center">
+  <strong><a href="https://abczxcqwqqcom-rgb.github.io/OpenPlanet/">🌐 在线体验开源星球 ↗</a></strong>
+  &nbsp; · &nbsp;
+  <a href="docs/mobile.webp">手机首页</a>
+  &nbsp; · &nbsp;
+  <a href="docs/detail.webp">项目详情</a>
+  &nbsp; · &nbsp;
+  <a href="docs/dark.webp">深色模式</a>
+</p>
 
-[手机首页](docs/mobile.webp) · [项目详情](docs/detail.webp) · [深色模式](docs/dark.webp)
+[![点击打开开源星球。首页提供中文搜索、分类筛选和项目卡片。](docs/desktop.webp)](https://abczxcqwqqcom-rgb.github.io/OpenPlanet/)
 
 ## 从一个问题开始
 
@@ -48,3 +56,7 @@ npm run build
 脚本通过 GitHub GraphQL API 获取仓库数据，全部成功后才会覆盖 [src/stats.json](src/stats.json)。若出现改名、迁移或归档，先核对仓库地址并更新目录。发布新版时使用重新生成的 HTML。浏览这个网站或使用已有快照构建时无需 GitHub CLI。
 
 第三方资源与许可见 [NOTICES.txt](NOTICES.txt)。
+
+## 发布方式
+
+本仓库用 `main` 保存源码，GitHub Pages 从 [`gh-pages` 分支](https://github.com/abczxcqwqqcom-rgb/OpenPlanet/tree/gh-pages)的根目录发布。修改源码后，运行测试和构建，将新生成的 `dist/index.html` 更新到 `gh-pages` 根目录，保留 `.nojekyll`。可在 [Actions](https://github.com/abczxcqwqqcom-rgb/OpenPlanet/actions) 查看部署结果。
