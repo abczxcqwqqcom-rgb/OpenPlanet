@@ -555,6 +555,13 @@ h2 {
   gap: 0.48em;
   white-space: nowrap;
 }
+.lang {
+  min-width: 0;
+}
+.lang span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .lang i {
   background: var(--muted);
   width: 0.76em;
@@ -650,6 +657,7 @@ dialog::backdrop {
   overflow-wrap: anywhere;
 }
 .detail p {
+  overflow-wrap: anywhere;
   margin: 1.4rem 0;
 }
 .tip {
@@ -965,7 +973,8 @@ dialog::backdrop {
     width: 100%;
     margin: 0;
     order: 3;
-    gap: 2.1rem;
+    justify-content: space-between;
+    gap: 0;
     height: 3.3rem;
     font-size: 1.05rem;
   }

@@ -2,7 +2,7 @@
 项目名称和品牌图标归各自的权利人所有，仅用于识别对应的开源项目。本站为独立项目目录，与 GitHub 和收录项目无隶属关系。
 Project logos are used for identification only.
 Simple Icons 16.41.0, https://simpleicons.org/ (CC0-1.0, brand guidelines may apply)
-Devicon https://devicon.dev/ (Astro, Hugging Face, JavaScript, Supabase, Vite, VS Code)
+Devicon https://devicon.dev/ (Astro, Blender, Bun, Docker, Git, Grafana, Hugging Face, JavaScript, Neovim, Playwright, PyTorch, Python, React, scikit-learn, Supabase, Svelte, TensorFlow, TypeScript, Vite, VS Code, Vue.js)
 AppFlowy logo from https://github.com/AppFlowy-IO/AppFlowy/blob/main/frontend/appflowy_flutter/linux/packaging/assets/logo.png
 GitHub repository metadata from https://docs.github.com/en/graphql
 

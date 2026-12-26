@@ -1,11 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowDownWideNarrow, Check, ChevronDown, Dice5, Moon, Search, Sun, X } from 'lucide-react'
 import { categories } from './catalog'
-import { all, orders, snapshotDate } from './directory'
+import { all, orders, sections } from './directory'
 import astronaut from './art/astronaut.webp'
 import planet from './art/planet.webp'
 
-const tabs = ['发现', '热门排行', '我的收藏']
+const tabs = Object.values(sections)
 
 function Brand() {
   return (
@@ -64,7 +64,7 @@ export function Header({ tab, changeTab, dark, onTheme, random }) {
   )
 }
 
-export function Hero({ tab, value, onChange, count }) {
+export function Hero({ tab, value, onChange, count, day, total, snapshotDate }) {
   const input = useRef(null)
   useEffect(() => {
     function slash(e) {
@@ -85,6 +85,13 @@ export function Hero({ tab, value, onChange, count }) {
     return () => document.removeEventListener('keydown', slash)
   }, [])
   const discover = tab === '发现'
+  const [, month, date] = day.split('-')
+  const subtitles = {
+    发现: `精选 ${total} 个 GitHub 开源项目，用中文带你轻松上手。`,
+    今日推荐: `${Number(month)} 月 ${Number(date)} 日 · 每类精选 1 个近期活跃的热门项目`,
+    热门排行: `按 GitHub Star 总数排序 · 数据截至 ${snapshotDate}`,
+    我的收藏: `已收藏 ${count} 个项目 · 仅保存在当前浏览器中`,
+  }
   return (
     <section className={'hero ' + (discover ? 'discover' : 'inner')}>
       {discover && (
@@ -114,13 +121,7 @@ export function Hero({ tab, value, onChange, count }) {
           tab
         )}
       </h1>
-      <p>
-        {discover
-          ? '精选 GitHub 上的优质开源项目，用中文带你轻松上手。'
-          : tab === '热门排行'
-            ? '按 GitHub Star 总数排序 · 数据截至 ' + snapshotDate
-            : '已收藏 ' + count + ' 个项目 · 仅保存在当前浏览器中'}
-      </p>
+      <p>{subtitles[tab]}</p>
       <div className="search" role="search">
         <Search />
         <input
@@ -231,7 +232,7 @@ function visibleCount() {
           ? 5
           : 7
 }
-export function Filters({ category, order, onCategory, onOrder, ranking }) {
+export function Filters({ category, order, onCategory, onOrder, fixedOrder }) {
   const [count, setCount] = useState(visibleCount)
   useEffect(() => {
     function resize() {
@@ -263,7 +264,7 @@ export function Filters({ category, order, onCategory, onOrder, ranking }) {
           onChoose={onCategory}
         />
       </div>
-      {!ranking && <Select sort items={orders} label={order} active={order} onChoose={onOrder} />}
+      {!fixedOrder && <Select sort items={orders} label={order} active={order} onChoose={onOrder} />}
     </div>
   )
 }

@@ -1,41 +1,12 @@
 import { useEffect, useRef } from 'react'
-import {
-  AudioLines,
-  Blocks,
-  BookOpen,
-  BookOpenText,
-  Bookmark,
-  Castle,
-  Clapperboard,
-  Cpu,
-  ExternalLink,
-  Flag,
-  Network,
-  Shuffle,
-  Star,
-  TrainFront,
-  Wrench,
-  X,
-} from 'lucide-react'
+import { Blocks, Bookmark, ExternalLink, Shuffle, Star, X } from 'lucide-react'
+import { drawings } from './drawings'
 import { starLabel } from './directory'
 
 const files = import.meta.glob('./logos/*.{svg,png}', { eager: true, query: '?url', import: 'default' })
 const icons = Object.fromEntries(
   Object.entries(files).map(([key, url]) => [key.split('/').pop().split('.')[0], url]),
 )
-const drawings = {
-  powertoys: [Wrench, '#2676de'],
-  hello: [BookOpenText, '#269273'],
-  comfy: [Network, '#6665dd'],
-  mindustry: [Blocks, '#d38624'],
-  whisper: [AudioLines, '#159e80'],
-  openttd: [TrainFront, '#c04034'],
-  handbrake: [Clapperboard, '#df8217'],
-  kart: [Flag, '#2586d5'],
-  books: [BookOpen, '#bd5d39'],
-  llama: [Cpu, '#8c5dda'],
-  unciv: [Castle, '#b58528'],
-}
 
 function Logo({ project: { icon } }) {
   if (icons[icon]) return <img className={'logo logo-' + icon} src={icons[icon]} alt="" />
@@ -68,7 +39,7 @@ function Info({ p }) {
       <span className="tag">{p.category}</span>
       <span className="lang">
         <i style={{ backgroundColor: p.color }} />
-        {p.lang}
+        <span title={p.lang}>{p.lang}</span>
       </span>
       <span className="stars" title={p.stars.toLocaleString('zh-CN') + ' Stars'}>
         <Star />
@@ -112,7 +83,7 @@ export function Detail({ project: p, saved, onSave, random, close }) {
   const github = 'https://github.com/' + p.repo
   const cta = p.url.includes('/releases')
     ? '查看发行版'
-    : p.url.startsWith(github)
+    : p.url.startsWith('https://github.com/')
       ? '查看指南'
       : '访问官网'
   return (

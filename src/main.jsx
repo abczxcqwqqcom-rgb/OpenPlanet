@@ -1,13 +1,18 @@
 import { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Bookmark, SearchX, ChevronDown } from 'lucide-react'
-import { all, orders, projects, results, snapshotDate } from './directory'
+import { all, orders, projects, results, sections } from './directory'
+import { useDirectory } from './useDirectory'
 import { Header, Hero, Filters } from './Controls'
 import { Card, Detail } from './Project'
 import './styles.css'
 
 const step = 12
 const defaults = { tab: '发现', category: all, query: '', order: orders[0] }
+function currentSection() {
+  const slug = location.hash.slice(1)
+  return Object.hasOwn(sections, slug) ? sections[slug] : defaults.tab
+}
 function read(key, fallback) {
   try {
     const value = JSON.parse(localStorage.getItem(key))
@@ -43,11 +48,14 @@ function App() {
   const [notice, notify] = useState('')
   const [dark, onTheme] = usePreference('openplanet.theme', false, notify)
   const [favorites, save] = usePreference('openplanet.saved', noFavorites, notify)
-  const [selected, open] = useState(null)
-  const [filters, setFilters] = useState(defaults)
+  const { items, day, snapshotDate } = useDirectory()
+  const [selectedRepo, setSelectedRepo] = useState(null)
+  const selected = items.find((p) => p.repo === selectedRepo)
+  const open = (p) => setSelectedRepo(p?.repo)
+  const [filters, setFilters] = useState(() => ({ ...defaults, tab: currentSection() }))
   const [limit, setLimit] = useState(step)
   const { tab, category, query, order } = filters
-  const found = results({ ...filters, favorites })
+  const found = results({ ...filters, favorites }, items, day)
   const noSaves = tab === '我的收藏' && !favorites.length
   const filtered = !!query.trim() || category !== all
 
@@ -64,9 +72,19 @@ function App() {
     setFilters({ ...filters, ...next })
     setLimit(step)
   }
-  function changeTab(tab) {
-    change({ ...defaults, tab })
+  function resetTab() {
+    setFilters({ ...defaults, tab: currentSection() })
+    setLimit(step)
+    setSelectedRepo(null)
     window.scrollTo({ top: 0 })
+  }
+  useEffect(() => {
+    window.addEventListener('hashchange', resetTab)
+    return () => window.removeEventListener('hashchange', resetTab)
+  }, [])
+  function changeTab(tab) {
+    if (tab === currentSection()) resetTab()
+    else location.hash = Object.keys(sections).find((key) => sections[key] === tab)
   }
   function toggleSave(repo) {
     const has = favorites.includes(repo)
@@ -74,7 +92,7 @@ function App() {
     save(has ? favorites.filter((r) => r !== repo) : [repo, ...favorites])
   }
   function random() {
-    const pool = projects.filter((p) => p !== selected)
+    const pool = items.filter((p) => p !== selected)
     open(pool[Math.floor(Math.random() * pool.length)])
   }
 
@@ -84,6 +102,9 @@ function App() {
       <main className="wrap">
         <Hero
           tab={tab}
+          day={day}
+          snapshotDate={snapshotDate}
+          total={items.length}
           value={query}
           onChange={(query) => change({ query })}
           count={favorites.length}
@@ -93,7 +114,7 @@ function App() {
             key={tab}
             category={category}
             order={order}
-            ranking={tab === '热门排行'}
+            fixedOrder={tab === '热门排行' || tab === '今日推荐'}
             onCategory={(category) => change({ category })}
             onOrder={(order) => change({ order })}
           />
@@ -132,7 +153,7 @@ function App() {
           </div>
         )}
         {limit < found.length && (
-          <button className="load-more outline" onClick={() => setLimit(limit + step)}>
+          <button className="load-more outline" onClick={() => setLimit(limit + step * 2)}>
             加载更多{' '}
             <span>
               {limit} / {found.length}
@@ -142,7 +163,7 @@ function App() {
         )}
       </main>
       <footer className="wrap">
-        <span>开源星球 · 收录 {projects.length} 个项目</span>
+        <span>开源星球 · 收录 {items.length} 个项目</span>
         <span>GitHub 数据更新于 {snapshotDate}</span>
       </footer>
       {selected && (
@@ -151,7 +172,7 @@ function App() {
           saved={favorites.includes(selected.repo)}
           onSave={toggleSave}
           random={random}
-          close={() => open(null)}
+          close={() => setSelectedRepo(null)}
         />
       )}
       <div className="notices" role="status">
