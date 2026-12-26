@@ -1,0 +1,45 @@
+name: 刷新 GitHub 项目数据
+
+on:
+  schedule:
+    # 06:23 Asia/Shanghai
+    - cron: '23 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/daily.yml
+      - src/catalog.js
+      - scripts/refresh.mjs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: openplanet-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
+      - name: 获取公开仓库数据
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npm run refresh
+      - name: 验证目录和快照
+        run: npm test
+      - name: 只提交验证通过的数据
+        run: |
+          git add -- src/stats.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m '更新开源项目数据'
+          git push origin HEAD:main
